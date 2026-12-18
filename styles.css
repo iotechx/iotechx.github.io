@@ -1,3 +1,21 @@
+@font-face {
+ font-family: "Rachana";
+ src: url("fonts/Rachana-Regular.woff2") format("woff2");
+ font-style: normal;
+ font-weight: 400;
+ font-display: swap;
+ unicode-range: U+0D00-0D7F;
+}
+
+@font-face {
+ font-family: "Rachana";
+ src: url("fonts/Rachana-Bold.woff2") format("woff2");
+ font-style: normal;
+ font-weight: 700;
+ font-display: swap;
+ unicode-range: U+0D00-0D7F;
+}
+
 :root {
  color-scheme: light;
  --canvas: #fff;
@@ -9,8 +27,8 @@
  --accent-dark: #bd4b0d;
  --accent-soft: #fff2e9;
  --green: #37433f;
- --serif: Georgia, "Times New Roman", serif;
- --sans: Arial, Helvetica, sans-serif;
+ --serif: "Rachana", Georgia, "Times New Roman", serif;
+ --sans: "Rachana", Arial, Helvetica, sans-serif;
 }
 
 *,
