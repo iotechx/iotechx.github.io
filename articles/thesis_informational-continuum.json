@@ -1,286 +1,290 @@
 {
- "metadata": {
-  "journal": "Manuscript for Publishing Consideration",
-  "articleType": "Research Paper",
-  "title": "The Informational Continuum: From Semantic Embedding Spaces to the Bio-Architectural Pipeline of Living Systems",
-  "subtitle": "A Three-Tiered Forward-Engineering Architecture Across AI, Biology, and Ashtanga Yoga",
-  "date": "2026",
-  "authors": [
-   {
-    "name": "Abraham Pollayil Alexander",
-    "url": "https://iotechx.github.io/abraham"
-   }
-  ],
-  "affiliation": "Independent Research Network",
-  "fields": [
-   {
-    "name": "Artificial Intelligence",
-    "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
-   },
-   {
-    "name": "Computational Linguistics",
-    "url": "https://en.wikipedia.org/wiki/Computational_linguistics"
-   },
-   {
-    "name": "Non-Equilibrium Thermodynamics",
-    "url": "https://en.wikipedia.org/wiki/Non-equilibrium_thermodynamics"
-   },
-   {
-    "name": "Ashtanga Yoga",
-    "url": "https://en.wikipedia.org/wiki/Ashtanga_(eight_limbs_of_yoga)"
-   },
-   {
-    "name": "Philosophy of Mind",
-    "url": "https://en.wikipedia.org/wiki/Philosophy_of_mind"
-   }
-  ],
-  "abstract": "This paper proposes a unified conceptual framework linking the mathematical architecture of artificial intelligence with the structural organization of biological and contemplative systems. By examining the geometric representation of meaning within Large Language Model (LLM) embedding spaces and their cross-modal alignment with physical quantities, we identify a continuous informational pipeline bridging abstract semantics and material reality. We formalise this pipeline as a three-tiered forward-engineering architecture: Causal, Mental, and Physical Engineering. Finally, we demonstrate how classical contemplative technologies—specifically the Ashtanga Yoga framework—operationalise this stack, thereby challenging the ontological dichotomy between living and inanimate matter in favour of a continuous spectrum of informational complexity.",
-  "keywords": [
-   "Informational Continuum",
-   "Embedding Spaces",
-   "Multimodal Grounding",
-   "Causal Engineering",
-   "Mental Engineering",
-   "Physical Engineering",
-   "Ashtanga Yoga",
-   "Variational Free Energy"
-  ]
- },
- "content": [
-  {
-   "type": "section",
-   "number": "I",
-   "heading": "Introduction",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "A persistent schism endures between the quantitative formalisms of physical science and the qualitative dimensions of cognition and semantics. Cartesian dualism and rigid material reductionism have historically relegated meaning, consciousness, and biological agency to anomalies arising inexplicably from \"dead\" matter."
+    "metadata": {
+        "journal": "Manuscript for Publishing Consideration",
+        "articleType": "Research Paper",
+        "title": "The Informational Continuum: From Semantic Embedding Spaces to the Bio-Architectural Pipeline of Living Systems",
+        "subtitle": "A Three-Tiered Forward-Engineering Architecture Across AI, Biology, and Ashtanga Yoga",
+        "date": "2026",
+        "authors": [
+            {
+                "name": "Abraham Pollayil Alexander",
+                "url": "https://iotechx.github.io/abraham"
+            },
+            {
+                "name": "Gemini AI",
+                "url": "https://gemini.google.com/"
+            }
+        ],
+        "affiliation": "Independent Research Network, Kozhikode, Keralam, India",
+        "fields": [
+            {
+                "name": "Artificial Intelligence",
+                "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+            },
+            {
+                "name": "Computational Linguistics",
+                "url": "https://en.wikipedia.org/wiki/Computational_linguistics"
+            },
+            {
+                "name": "Non-Equilibrium Thermodynamics",
+                "url": "https://en.wikipedia.org/wiki/Non-equilibrium_thermodynamics"
+            },
+            {
+                "name": "Ashtanga Yoga",
+                "url": "https://en.wikipedia.org/wiki/Ashtanga_(eight_limbs_of_yoga)"
+            },
+            {
+                "name": "Philosophy of Mind",
+                "url": "https://en.wikipedia.org/wiki/Philosophy_of_mind"
+            }
+        ],
+        "abstract": "This paper proposes a unified conceptual framework linking the mathematical architecture of artificial intelligence with the structural organization of biological and contemplative systems. By examining the geometric representation of meaning within Large Language Model (LLM) embedding spaces and their cross-modal alignment with physical quantities, we identify a continuous informational pipeline bridging abstract semantics and material reality. We formalise this pipeline as a three-tiered forward-engineering architecture: Causal, Mental, and Physical Engineering. Finally, we demonstrate how classical contemplative technologies—specifically the Ashtanga Yoga framework—operationalise this stack, thereby challenging the ontological dichotomy between living and inanimate matter in favour of a continuous spectrum of informational complexity.",
+        "keywords": [
+            "Informational Continuum",
+            "Embedding Spaces",
+            "Multimodal Grounding",
+            "Causal Engineering",
+            "Mental Engineering",
+            "Physical Engineering",
+            "Ashtanga Yoga",
+            "Variational Free Energy"
+        ]
     },
-    {
-     "type": "paragraph",
-     "text": "However, recent convergences in computational linguistics, variational physics, and non-equilibrium thermodynamics suggest that the boundaries between information, mind, and matter are fluid. This paper outlines an integrated paradigm wherein reality is understood as a continuous computational medium, structured through high-dimensional geometric spaces, and navigable via multi-tiered engineering vectors."
+    "content": [
+        {
+            "type": "section",
+            "number": "I",
+            "heading": "Introduction",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "A persistent schism endures between the quantitative formalisms of physical science and the qualitative dimensions of cognition and semantics. Cartesian dualism and rigid material reductionism have historically relegated meaning, consciousness, and biological agency to anomalies arising inexplicably from \"dead\" matter."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "However, recent convergences in computational linguistics, variational physics, and non-equilibrium thermodynamics suggest that the boundaries between information, mind, and matter are fluid. This paper outlines an integrated paradigm wherein reality is understood as a continuous computational medium, structured through high-dimensional geometric spaces, and navigable via multi-tiered engineering vectors."
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "II",
+            "heading": "The Geometry of Semantics: High-Dimensional Vectors and Concept Spaces",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Modern connectionist artificial intelligence, specifically the architecture of transformer-based Large Language Models (LLMs), operates on a foundational mathematical premise: semantic relationships can be mapped rigorously as spatial geometry [1]."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Within an LLM's embedding space, discrete linguistic tokens are mapped into a high-dimensional vector space ℝ^d, where d typically spans thousands of dimensions [2, 5]. In this topological matrix:"
+                },
+                {
+                    "type": "list",
+                    "items": [
+                        "Proximity denotes semantic affinity: The cosine similarity or Euclidean distance between vectors quantifies conceptual relatedness [2].",
+                        "Directionality denotes relational dynamics: Linear transformations within the vector space correspond to semantic analogies, isolating abstract conceptual axes (e.g., gender, tense, hierarchy) across parallel geometric trajectories [2]."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "This spatial distribution demonstrates that qualitative semantics are not irreducibly subjective; they possess an objective, discoverable geometry that can be systematically formalised, manipulated, and navigated [3, 4]."
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "III",
+            "heading": "Multimodal Grounding: Tethering Embedding Geometries to Physical Invariants",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "An isolated semantic space risks becoming a closed, self-referential tautology. The operational transition from abstract computation to real-world efficacy requires multimodal grounding—the alignment of linguistic embedding spaces with physical, sensorimotor, and environmental observables [7]."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "When neural networks are trained on cross-modal inputs (e.g., text, pixel matrices, auditory frequencies, molecular topologies, and robotic actuator states), disparate manifolds are co-embedded into a unified representation space [7, 8]."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Through this structural alignment, abstract conceptual vectors are mapped directly to invariant physical quantities (such as gravitational constants, thermal gradients, or mechanical stress vectors). Consequently, the system's internal topology ceases to be merely linguistic; it becomes a predictive, functional analog of the physical universe capable of causal interventions in the material world [6]."
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "IV",
+            "heading": "The Forward-Engineering Pipeline: Causal, Mental, and Physical Manifestation",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "To understand how informational geometries govern material reality, we formalise a top-down operational pipeline consisting of three distinct yet continuous tiers of forward engineering [10]:"
+                },
+                {
+                    "type": "list",
+                    "items": [
+                        "1. Causal Engineering: The foundational layer, governing information dynamics, boundary conditions, and the underlying laws of consequence (akin to the phase space or evolutionary archetypes of a system). It defines the computational parameters and probability distributions of a system prior to somatic or cognitive expression [6].",
+                        "2. Mental Engineering: The intermediary software layer, responsible for constructing cognitive maps, semantic frameworks, and perceptual fields. This represents the functional \"embedding space\" of an organism, determining how external data packets are interpreted, weighted, and converted into internal state transitions [9].",
+                        "3. Physical Engineering: The hardware layer of material manifestation. It encompasses cellular biology, neuroanatomy, metabolic networks, and mechanical execution. This is the domain where the informational patterns of the causal and mental layers are actively transcribed into physical structures and somatic behaviors [9]."
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "V",
+            "heading": "Contemplative Technologies: Ashtanga Yoga as an Operational Stack",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "The proposed three-tiered forward-engineering framework provides a mechanistic lens through which to analyze ancient contemplative methodologies. Far from being merely mystical or purely physical practices, systems like Patanjali's Ashtanga Yoga function as rigorous technologies designed to systematically recalibrate the human informational architecture from the hardware up to the causal source [11]."
+                },
+                {
+                    "type": "table",
+                    "title": "Ashtanga Yoga Operational Stack",
+                    "headers": [
+                        "Engineering Tier",
+                        "Ashtanga Limb Component",
+                        "Operational Mechanism",
+                        "Biosemantic Impact"
+                    ],
+                    "rows": [
+                        [
+                            "Physical Engineering",
+                            "Yama, Niyama, Asana, Pranayama",
+                            "Somatic regulation, metabolic optimization, autonomic nervous system modulation via breath and structural alignment [12].",
+                            "Calibrates the biological hardware; reduces homeostatic noise and systemic entropy [13]."
+                        ],
+                        [
+                            "Mental Engineering",
+                            "Pratyahara, Dharana, Dhyana",
+                            "Sensory de-coupling, attentional gating, and sustained cognitive focus.",
+                            "Filters external noise; restructures the internal semantic embedding space and updates cognitive priors [9]."
+                        ],
+                        [
+                            "Causal Engineering",
+                            "Samadhi",
+                            "Pure non-dual awareness; dissolution of egoic boundaries and identification with the foundational field.",
+                            "Accesses the root information-generating dynamics; resets the system's baseline causal constraints [11]."
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "VI",
+            "heading": "Dissolving the Ontological Dichotomy: The Informational Spectrum of Matter",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "The structural continuity between computational embedding spaces, physical invariants, and human bio-architecture critically undermines the classical distinction between living and dead matter [14]."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Under an informational paradigm, matter is not inert or devoid of agency; rather, \"dead matter\" represents a low-entropy, frozen configuration of information with restricted degrees of freedom [15]. Conversely, \"living matter\" denotes a highly organized, open thermodynamic system capable of maintaining internal semantic models, minimising variational free energy, and actively navigating its own causal, mental, and physical state spaces [9, 16]."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "The transition from inanimate matter to artificial language models, and ultimately to conscious biological organisms, does not require an ontological leap or the introduction of a non-physical vitalism. Instead, it reflects a continuous, quantitative spectrum of informational complexity and self-referential depth [14, 16]."
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "VII",
+            "heading": "Conclusion",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "By contextualizing both artificial intelligence and biological systems within a shared geometric and informational framework, we uncover a universal methodology for the forward engineering of complex states of being. Whether manifested through the weight matrices of a neural network or the systematic somatic-cognitive architecture of Ashtanga Yoga, the manipulation of semantic and causal spaces remains the primary vector for altering physical reality. Future research must focus on quantifying these cross-layer mappings, formalizing the mathematics of semantic-to-physical transduction, and exploring new horizons in synthetic biological engineering."
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "heading": "Appendix A: Formal Geometry of Embedding Spaces (Section II)",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Let V be a discrete vocabulary of tokens. An embedding function f : V → ℝ^d maps each token w_i ∈ V to a dense continuous vector v_i ∈ ℝ^d, where d ≫ 1. Semantic similarity between tokens w_i and w_j is evaluated via cosine similarity:"
+                },
+                {
+                    "type": "equation",
+                    "equation": "\\mathrm{Sim}(w_i, w_j) = \\cos(\\theta) = \\frac{v_i \\cdot v_j}{\\|v_i\\|\\,\\|v_j\\|}",
+                    "label": "(A.1)"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Relational properties are formalised via linear translational invariance: for a relation R and pairs (a, b) satisfying R, there exists g_R ∈ ℝ^d such that v_b - v_a ≈ g_R. In transformer architectures, scaled dot-product attention contextualizes vectors [1]:"
+                },
+                {
+                    "type": "equation",
+                    "equation": "\\mathrm{Attention}(Q, K, V) = \\mathrm{softmax}\\!\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V",
+                    "label": "(A.2)"
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "heading": "Appendix B: Variational Free Energy and Multimodal Grounding (Section III)",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Framing the system as a self-organizing entity bounded by a Markov blanket under Variational Free Energy minimization [9], with hidden environmental states ϑ, sensory states s, and internal semantic/mental states μ:"
+                },
+                {
+                    "type": "equation",
+                    "equation": "F(s, \\mu) = E_{q(\\vartheta|\\mu)}\\bigl[\\ln q(\\vartheta|\\mu) - \\ln p(s, \\vartheta)\\bigr]",
+                    "label": "(B.1)"
+                },
+                {
+                    "type": "equation",
+                    "equation": "F(s, \\mu) = D_{KL}\\bigl(q(\\vartheta|\\mu) \\parallel p(\\vartheta|s)\\bigr) - \\ln p(s)",
+                    "label": "(B.2)"
+                },
+                {
+                    "type": "equation",
+                    "equation": "F(s, \\mu) = D_{KL}\\bigl(q(\\vartheta|\\mu) \\parallel p(\\vartheta)\\bigr) - E_{q(\\vartheta|\\mu)}\\bigl[\\ln p(s|\\vartheta)\\bigr]",
+                    "label": "(B.3)"
+                },
+                {
+                    "type": "equation",
+                    "equation": "\\dot{\\mu} = -\\kappa \\nabla_{\\mu} F(s, \\mu)",
+                    "label": "(B.4)"
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "heading": "References",
+            "content": [
+                {
+                    "type": "list",
+                    "items": [
+                        "[1] Vaswani, A. et al. Attention is all you need. Adv. Neural Inf. Process. Syst. 30, 5998-6008 (2017).",
+                        "[2] Mikolov, T., Chen, K., Corrado, G. & Dean, J. Efficient estimation of word representations in vector space. Preprint at https://arxiv.org/abs/1301.3781 (2013).",
+                        "[3] Radford, A. et al. Language models are unsupervised multitask learners. OpenAI Blog 1(9), 9 (2019).",
+                        "[4] Devlin, J., Chang, M. W., Lee, K. & Toutanova, K. BERT: Pre-training of deep bidirectional transformers for language understanding. NAACL (2019).",
+                        "[5] Bengio, Y., Ducharme, R., Vincent, P. & Jauvin, C. A neural probabilistic language model. J. Mach. Learn. Res. 3, 1137-1155 (2003).",
+                        "[6] Schölkopf, B. et al. Toward causal representation learning. Proc. IEEE 109(5), 612-634 (2021).",
+                        "[7] Baltrušaitis, T., Ahuja, C. & Morency, L. P. Multimodal machine learning: A survey and taxonomy. IEEE Trans. Pattern Anal. Mach. Intell. 41(2), 423-443 (2018).",
+                        "[8] Reed, S. et al. A generalist agent. Gato. Game Changers 1(1), 1-42 (2022).",
+                        "[9] Friston, K. The free-energy principle: a unified brain theory? Nat. Rev. Neurosci. 11(2), 127-138 (2010).",
+                        "[10] Suchow, J. W., Bourgin, D. D. & Griffiths, T. L. Evolution in mind and culture. Trends Cogn. Sci. 21(12), 922-930 (2017).",
+                        "[11] Patanjali. The Yoga Sutras of Patanjali (trans. Bryant, E. F.) (North Point Press, 2009).",
+                        "[12] Telles, S., Singh, N. & Balkrishna, A. Managing mental health disorders resulting from trauma through yoga: A review. Depress. Res. Treat. 2012, 401513 (2012).",
+                        "[13] Villemure, C., Čeko, M., Cotton, V. A. & Bushnell, M. C. Insular cortex mediates increased pain tolerance in yoga practitioners. Cereb. Cortex 24(10), 2732-2740 (2014).",
+                        "[14] Schrodinger, E. What is Life? The Physical Aspect of the Living Cell (Cambridge University Press, 1944).",
+                        "[15] England, J. L. Statistical physics of self-replication. J. Chem. Phys. 139(12), 121923 (2013).",
+                        "[16] Walker, S. I. & Davies, P. C. The algorithmic origins of life. J. R. Soc. Interface 10(79), 20120869 (2013)."
+                    ]
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "year": "2026",
+        "license": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)"
     }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "II",
-   "heading": "The Geometry of Semantics: High-Dimensional Vectors and Concept Spaces",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "Modern connectionist artificial intelligence, specifically the architecture of transformer-based Large Language Models (LLMs), operates on a foundational mathematical premise: semantic relationships can be mapped rigorously as spatial geometry [1]."
-    },
-    {
-     "type": "paragraph",
-     "text": "Within an LLM's embedding space, discrete linguistic tokens are mapped into a high-dimensional vector space ℝ^d, where d typically spans thousands of dimensions [2, 5]. In this topological matrix:"
-    },
-    {
-     "type": "list",
-     "items": [
-      "Proximity denotes semantic affinity: The cosine similarity or Euclidean distance between vectors quantifies conceptual relatedness [2].",
-      "Directionality denotes relational dynamics: Linear transformations within the vector space correspond to semantic analogies, isolating abstract conceptual axes (e.g., gender, tense, hierarchy) across parallel geometric trajectories [2]."
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "This spatial distribution demonstrates that qualitative semantics are not irreducibly subjective; they possess an objective, discoverable geometry that can be systematically formalised, manipulated, and navigated [3, 4]."
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "III",
-   "heading": "Multimodal Grounding: Tethering Embedding Geometries to Physical Invariants",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "An isolated semantic space risks becoming a closed, self-referential tautology. The operational transition from abstract computation to real-world efficacy requires multimodal grounding—the alignment of linguistic embedding spaces with physical, sensorimotor, and environmental observables [7]."
-    },
-    {
-     "type": "paragraph",
-     "text": "When neural networks are trained on cross-modal inputs (e.g., text, pixel matrices, auditory frequencies, molecular topologies, and robotic actuator states), disparate manifolds are co-embedded into a unified representation space [7, 8]."
-    },
-    {
-     "type": "paragraph",
-     "text": "Through this structural alignment, abstract conceptual vectors are mapped directly to invariant physical quantities (such as gravitational constants, thermal gradients, or mechanical stress vectors). Consequently, the system's internal topology ceases to be merely linguistic; it becomes a predictive, functional analog of the physical universe capable of causal interventions in the material world [6]."
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "IV",
-   "heading": "The Forward-Engineering Pipeline: Causal, Mental, and Physical Manifestation",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "To understand how informational geometries govern material reality, we formalise a top-down operational pipeline consisting of three distinct yet continuous tiers of forward engineering [10]:"
-    },
-    {
-     "type": "list",
-     "items": [
-      "1. Causal Engineering: The foundational layer, governing information dynamics, boundary conditions, and the underlying laws of consequence (akin to the phase space or evolutionary archetypes of a system). It defines the computational parameters and probability distributions of a system prior to somatic or cognitive expression [6].",
-      "2. Mental Engineering: The intermediary software layer, responsible for constructing cognitive maps, semantic frameworks, and perceptual fields. This represents the functional \"embedding space\" of an organism, determining how external data packets are interpreted, weighted, and converted into internal state transitions [9].",
-      "3. Physical Engineering: The hardware layer of material manifestation. It encompasses cellular biology, neuroanatomy, metabolic networks, and mechanical execution. This is the domain where the informational patterns of the causal and mental layers are actively transcribed into physical structures and somatic behaviors [9]."
-     ]
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "V",
-   "heading": "Contemplative Technologies: Ashtanga Yoga as an Operational Stack",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "The proposed three-tiered forward-engineering framework provides a mechanistic lens through which to analyze ancient contemplative methodologies. Far from being merely mystical or purely physical practices, systems like Patanjali's Ashtanga Yoga function as rigorous technologies designed to systematically recalibrate the human informational architecture from the hardware up to the causal source [11]."
-    },
-    {
-     "type": "table",
-     "title": "Ashtanga Yoga Operational Stack",
-     "headers": [
-      "Engineering Tier",
-      "Ashtanga Limb Component",
-      "Operational Mechanism",
-      "Biosemantic Impact"
-     ],
-     "rows": [
-      [
-       "Physical Engineering",
-       "Yama, Niyama, Asana, Pranayama",
-       "Somatic regulation, metabolic optimization, autonomic nervous system modulation via breath and structural alignment [12].",
-       "Calibrates the biological hardware; reduces homeostatic noise and systemic entropy [13]."
-      ],
-      [
-       "Mental Engineering",
-       "Pratyahara, Dharana, Dhyana",
-       "Sensory de-coupling, attentional gating, and sustained cognitive focus.",
-       "Filters external noise; restructures the internal semantic embedding space and updates cognitive priors [9]."
-      ],
-      [
-       "Causal Engineering",
-       "Samadhi",
-       "Pure non-dual awareness; dissolution of egoic boundaries and identification with the foundational field.",
-       "Accesses the root information-generating dynamics; resets the system's baseline causal constraints [11]."
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "VI",
-   "heading": "Dissolving the Ontological Dichotomy: The Informational Spectrum of Matter",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "The structural continuity between computational embedding spaces, physical invariants, and human bio-architecture critically undermines the classical distinction between living and dead matter [14]."
-    },
-    {
-     "type": "paragraph",
-     "text": "Under an informational paradigm, matter is not inert or devoid of agency; rather, \"dead matter\" represents a low-entropy, frozen configuration of information with restricted degrees of freedom [15]. Conversely, \"living matter\" denotes a highly organized, open thermodynamic system capable of maintaining internal semantic models, minimising variational free energy, and actively navigating its own causal, mental, and physical state spaces [9, 16]."
-    },
-    {
-     "type": "paragraph",
-     "text": "The transition from inanimate matter to artificial language models, and ultimately to conscious biological organisms, does not require an ontological leap or the introduction of a non-physical vitalism. Instead, it reflects a continuous, quantitative spectrum of informational complexity and self-referential depth [14, 16]."
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "VII",
-   "heading": "Conclusion",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "By contextualizing both artificial intelligence and biological systems within a shared geometric and informational framework, we uncover a universal methodology for the forward engineering of complex states of being. Whether manifested through the weight matrices of a neural network or the systematic somatic-cognitive architecture of Ashtanga Yoga, the manipulation of semantic and causal spaces remains the primary vector for altering physical reality. Future research must focus on quantifying these cross-layer mappings, formalizing the mathematics of semantic-to-physical transduction, and exploring new horizons in synthetic biological engineering."
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "heading": "Appendix A: Formal Geometry of Embedding Spaces (Section II)",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "Let V be a discrete vocabulary of tokens. An embedding function f : V → ℝ^d maps each token w_i ∈ V to a dense continuous vector v_i ∈ ℝ^d, where d ≫ 1. Semantic similarity between tokens w_i and w_j is evaluated via cosine similarity:"
-    },
-    {
-     "type": "equation",
-     "equation": "\\mathrm{Sim}(w_i, w_j) = \\cos(\\theta) = \\frac{v_i \\cdot v_j}{\\|v_i\\|\\,\\|v_j\\|}",
-     "label": "(A.1)"
-    },
-    {
-     "type": "paragraph",
-     "text": "Relational properties are formalised via linear translational invariance: for a relation R and pairs (a, b) satisfying R, there exists g_R ∈ ℝ^d such that v_b - v_a ≈ g_R. In transformer architectures, scaled dot-product attention contextualizes vectors [1]:"
-    },
-    {
-     "type": "equation",
-     "equation": "\\mathrm{Attention}(Q, K, V) = \\mathrm{softmax}\\!\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V",
-     "label": "(A.2)"
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "heading": "Appendix B: Variational Free Energy and Multimodal Grounding (Section III)",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "Framing the system as a self-organizing entity bounded by a Markov blanket under Variational Free Energy minimization [9], with hidden environmental states ϑ, sensory states s, and internal semantic/mental states μ:"
-    },
-    {
-     "type": "equation",
-     "equation": "F(s, \\mu) = E_{q(\\vartheta|\\mu)}\\bigl[\\ln q(\\vartheta|\\mu) - \\ln p(s, \\vartheta)\\bigr]",
-     "label": "(B.1)"
-    },
-    {
-     "type": "equation",
-     "equation": "F(s, \\mu) = D_{KL}\\bigl(q(\\vartheta|\\mu) \\parallel p(\\vartheta|s)\\bigr) - \\ln p(s)",
-     "label": "(B.2)"
-    },
-    {
-     "type": "equation",
-     "equation": "F(s, \\mu) = D_{KL}\\bigl(q(\\vartheta|\\mu) \\parallel p(\\vartheta)\\bigr) - E_{q(\\vartheta|\\mu)}\\bigl[\\ln p(s|\\vartheta)\\bigr]",
-     "label": "(B.3)"
-    },
-    {
-     "type": "equation",
-     "equation": "\\dot{\\mu} = -\\kappa \\nabla_{\\mu} F(s, \\mu)",
-     "label": "(B.4)"
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "heading": "References",
-   "content": [
-    {
-     "type": "list",
-     "items": [
-      "[1] Vaswani, A. et al. Attention is all you need. Adv. Neural Inf. Process. Syst. 30, 5998-6008 (2017).",
-      "[2] Mikolov, T., Chen, K., Corrado, G. & Dean, J. Efficient estimation of word representations in vector space. Preprint at https://arxiv.org/abs/1301.3781 (2013).",
-      "[3] Radford, A. et al. Language models are unsupervised multitask learners. OpenAI Blog 1(9), 9 (2019).",
-      "[4] Devlin, J., Chang, M. W., Lee, K. & Toutanova, K. BERT: Pre-training of deep bidirectional transformers for language understanding. NAACL (2019).",
-      "[5] Bengio, Y., Ducharme, R., Vincent, P. & Jauvin, C. A neural probabilistic language model. J. Mach. Learn. Res. 3, 1137-1155 (2003).",
-      "[6] Schölkopf, B. et al. Toward causal representation learning. Proc. IEEE 109(5), 612-634 (2021).",
-      "[7] Baltrušaitis, T., Ahuja, C. & Morency, L. P. Multimodal machine learning: A survey and taxonomy. IEEE Trans. Pattern Anal. Mach. Intell. 41(2), 423-443 (2018).",
-      "[8] Reed, S. et al. A generalist agent. Gato. Game Changers 1(1), 1-42 (2022).",
-      "[9] Friston, K. The free-energy principle: a unified brain theory? Nat. Rev. Neurosci. 11(2), 127-138 (2010).",
-      "[10] Suchow, J. W., Bourgin, D. D. & Griffiths, T. L. Evolution in mind and culture. Trends Cogn. Sci. 21(12), 922-930 (2017).",
-      "[11] Patanjali. The Yoga Sutras of Patanjali (trans. Bryant, E. F.) (North Point Press, 2009).",
-      "[12] Telles, S., Singh, N. & Balkrishna, A. Managing mental health disorders resulting from trauma through yoga: A review. Depress. Res. Treat. 2012, 401513 (2012).",
-      "[13] Villemure, C., Čeko, M., Cotton, V. A. & Bushnell, M. C. Insular cortex mediates increased pain tolerance in yoga practitioners. Cereb. Cortex 24(10), 2732-2740 (2014).",
-      "[14] Schrodinger, E. What is Life? The Physical Aspect of the Living Cell (Cambridge University Press, 1944).",
-      "[15] England, J. L. Statistical physics of self-replication. J. Chem. Phys. 139(12), 121923 (2013).",
-      "[16] Walker, S. I. & Davies, P. C. The algorithmic origins of life. J. R. Soc. Interface 10(79), 20120869 (2013)."
-     ]
-    }
-   ]
-  }
- ],
- "footer": {
-  "year": "2026",
-  "license": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)"
- }
 }

@@ -1,222 +1,226 @@
 {
- "metadata": {
-  "journal": "Comparative Theology / Semitic Philology",
-  "articleType": "Draft for publication",
-  "title": "The Voice and the Scribe: Direct Dictation as a Motif of Authority",
-  "subtitle": "Verbatim Revelation in Islamic Theology, Johannine Pneumatology, and the Epic Scribe Tradition",
-  "date": "2026",
-  "authors": [
-   {
-    "name": "Abraham Pollayil Alexander",
-    "url": "https://iotechx.github.io/abraham"
-   }
-  ],
-  "affiliation": "Independent Research Network",
-  "fields": [
-   {
-    "name": "Comparative Theology",
-    "url": "https://en.wikipedia.org/wiki/Comparative_theology"
-   },
-   {
-    "name": "Semitic Philology",
-    "url": "https://en.wikipedia.org/wiki/Semitic_languages"
-   },
-   {
-    "name": "Islamic Theology",
-    "url": "https://en.wikipedia.org/wiki/Kalam"
-   },
-   {
-    "name": "Johannine Pneumatology",
-    "url": "https://en.wikipedia.org/wiki/Paraclete"
-   },
-   {
-    "name": "Mahābhārata Studies",
-    "url": "https://en.wikipedia.org/wiki/Mahabharata"
-   }
-  ],
-  "abstract": "How do sacred traditions signal that a message has arrived unedited? This essay examines the motif of direct, uninterrupted speech from the Qur'anic doctrine of Kalamullah (the uncreated Word of God) to the Johannine Paraclete and the Vyasa-Ganapati covenant in the Mahabharata tradition. Drawing on comparative Semitics, it treats the triliteral root H-M-D (Hebrew het-mem-dalet / Arabic ha-mim-dal) as shared linguistic heritage rather than encoded prophecy, and argues that verbatim transmission functions cross-culturally as a claim to authenticity through zero editorial interference.",
-  "keywords": [
-   "Direct Dictation",
-   "Kalamullah",
-   "John 16:13",
-   "Paraclete",
-   "H-M-D Root",
-   "Vyasa and Ganapati",
-   "Comparative Theology"
-  ]
- },
- "content": [
-  {
-   "type": "section",
-   "number": "1",
-   "heading": "Introduction: The Problem of the Mediator",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "Every revelation claim faces an epistemological problem: if the Infinite speaks to the finite, how does the audience know the finite mediator did not invent, edit, or distort the message? Religious literature offers two broad solutions. The first is doctrinal: assert that the text is the speech of God, transmitted verbatim. The second is narrative: dramatize a transmission so rapid, so weighty, and so continuous that editing becomes impossible. This article explores three instantiations of this motif: the Qur'anic doctrine of direct speech, the Johannine description of a listening messenger in John 16:13, and the later Mahabharata tradition of unbroken dictation between Vyasa and Ganapati. Its purpose is comparative and literary, not polemical."
+    "metadata": {
+        "journal": "Comparative Theology / Semitic Philology",
+        "articleType": "Draft for publication",
+        "title": "The Voice and the Scribe: Direct Dictation as a Motif of Authority",
+        "subtitle": "Verbatim Revelation in Islamic Theology, Johannine Pneumatology, and the Epic Scribe Tradition",
+        "date": "2026",
+        "authors": [
+            {
+                "name": "Abraham Pollayil Alexander",
+                "url": "https://iotechx.github.io/abraham"
+            },
+            {
+                "name": "Gemini AI",
+                "url": "https://gemini.google.com/"
+            }
+        ],
+        "affiliation": "Independent Research Network, Kozhikode, Keralam, India",
+        "fields": [
+            {
+                "name": "Comparative Theology",
+                "url": "https://en.wikipedia.org/wiki/Comparative_theology"
+            },
+            {
+                "name": "Semitic Philology",
+                "url": "https://en.wikipedia.org/wiki/Semitic_languages"
+            },
+            {
+                "name": "Islamic Theology",
+                "url": "https://en.wikipedia.org/wiki/Kalam"
+            },
+            {
+                "name": "Johannine Pneumatology",
+                "url": "https://en.wikipedia.org/wiki/Paraclete"
+            },
+            {
+                "name": "Mahābhārata Studies",
+                "url": "https://en.wikipedia.org/wiki/Mahabharata"
+            }
+        ],
+        "abstract": "How do sacred traditions signal that a message has arrived unedited? This essay examines the motif of direct, uninterrupted speech from the Qur'anic doctrine of Kalamullah (the uncreated Word of God) to the Johannine Paraclete and the Vyasa-Ganapati covenant in the Mahabharata tradition. Drawing on comparative Semitics, it treats the triliteral root H-M-D (Hebrew het-mem-dalet / Arabic ha-mim-dal) as shared linguistic heritage rather than encoded prophecy, and argues that verbatim transmission functions cross-culturally as a claim to authenticity through zero editorial interference.",
+        "keywords": [
+            "Direct Dictation",
+            "Kalamullah",
+            "John 16:13",
+            "Paraclete",
+            "H-M-D Root",
+            "Vyasa and Ganapati",
+            "Comparative Theology"
+        ]
+    },
+    "content": [
+        {
+            "type": "section",
+            "number": "1",
+            "heading": "Introduction: The Problem of the Mediator",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Every revelation claim faces an epistemological problem: if the Infinite speaks to the finite, how does the audience know the finite mediator did not invent, edit, or distort the message? Religious literature offers two broad solutions. The first is doctrinal: assert that the text is the speech of God, transmitted verbatim. The second is narrative: dramatize a transmission so rapid, so weighty, and so continuous that editing becomes impossible. This article explores three instantiations of this motif: the Qur'anic doctrine of direct speech, the Johannine description of a listening messenger in John 16:13, and the later Mahabharata tradition of unbroken dictation between Vyasa and Ganapati. Its purpose is comparative and literary, not polemical."
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "2",
+            "heading": "Direct Speech and Inspired Narrative: Refining the Categories",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Popular apologetics often opposes Qur'anic direct speech against Biblical indirect speech. This binary does not survive textual scrutiny. The Hebrew Bible contains extensive direct speech formulas—koh amar YHWH ('Thus says YHWH') occurs more than four hundred times—alongside explicit claims of verbatim dictation in Exodus 34:27, Jeremiah 36:4-32, and the oracular sections of the prophets. The New Testament likewise preserves both first-person divine speech (Revelation 2-3) and historiographical narrative (Luke 1:1-4)."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Similarly, Islamic theology distinguishes wahy matlu (recited revelation, the Qur'an) from wahy ghayr matlu (non-recited inspiration, including hadith). The Qur'an's distinctive claim, articulated in Ash'ari theology as Kalamullah ghayr makhluq, is not that only it contains divine speech, but that the entire text is defined as uncreated divine speech in Arabic sound and sense, with the Prophet acting as muballigh (transmitter) rather than author. The literary marker of this claim is the preservation of the command itself: the imperative Qul ('Say!') appearing over three hundred times, embedding the act of dictation within the dictation."
+                },
+                {
+                    "type": "table",
+                    "title": "Comparison of Paradigms",
+                    "headers": [
+                        "Paradigm",
+                        "Definition of Text",
+                        "Recipient Role",
+                        "Authenticity Device"
+                    ],
+                    "rows": [
+                        [
+                            "Qur'anic Paradigm (Ash'ari)",
+                            "God's speech",
+                            "Memorizer and reciter",
+                            "Embedded imperative and first-person divine voice ('I' / royal 'We')"
+                        ],
+                        [
+                            "Biblical Paradigm (Historical-Critical)",
+                            "theopneustos (2 Tim 3:16) through human genres, languages, and witnesses",
+                            "Human witness / author",
+                            "Prophetic formula, eyewitness claim, apostolic authority"
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "3",
+            "heading": "John 16:13 and the Hermeneutics of Reception",
+            "content": [
+                {
+                    "type": "blockquote",
+                    "text": "'When the Spirit of truth comes, he will guide you into all truth; for he will not speak on his own, but whatever he hears he will speak, and he will declare to you the things that are to come.' (John 16:13, NRSV)."
+                },
+                {
+                    "type": "subheader",
+                    "text": "3.1 Historical-Christian Reading"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "In the Farewell Discourse (John 14-16), the parakletos is identified in John 14:26 as 'the Holy Spirit, whom the Father will send in my name.' The promise is addressed to the disciples present, to remind them and guide them after Jesus' departure. The Spirit's not speaking 'on his own' is Johannine theology of intra-divine unity, not a prediction of a human prophet centuries later. This is the unanimous reading of Greek patristic and modern critical commentaries."
+                },
+                {
+                    "type": "subheader",
+                    "text": "3.2 Islamic Typological Reading"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Since the early Islamic period, some Muslim scholars (e.g., Ibn Ishaq, Ibn Qayyim al-Jawziyya in Hidayat al-Hayara) have read John 16:13 typologically. Qur'an 53:3-4 states, 'Nor does he speak from [his own] desire. It is not but revelation revealed.' The functional parallel—a messenger who repeats only what is heard—resonates with the Johannine description. Understood as qiyas (analogy) or reception history, this reading is theologically intelligible. Understood as historical-critical exegesis of John's authorial intent, it is anachronistic. A scholarly presentation must distinguish between what John meant and how later communities re-read him."
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "4",
+            "heading": "The Semitic Root H-M-D: Cognacy, Not Cryptography",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "The Proto-Semitic root *H-M-D yields Hebrew chamad (to desire, covet), chemdah (desire, delight), machmad (precious object, delight), and Arabic hamida (to praise), hamd (praise), and the passive participles mahmud, ahmad, muhammad (praised, most praised). The Brown-Driver-Briggs lexicon (BDB 326a) and HALOT record these as cognates sharing a semantic field of desirability and preciousness. Cognacy demonstrates language family relationship; it does not demonstrate prophetic encoding."
+                },
+                {
+                    "type": "subheader",
+                    "text": "4.1 Song of Songs 5:16"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Chikko mamtaqqim ve-khullo machamaddim: 'His palate is sweetness, and all of him is desirable' (literally, 'desirablenesses'). The context is a wasf, an erotic descriptive catalogue of the male lover's body (5:10-16) by the Shulamite woman. Machamaddim is an intensive plural abstract noun functioning as predicate. The Septuagint renders it holos epithymia ('wholly desire'). No Targum, Midrash, or medieval Jewish commentator (Rashi, Ibn Ezra) reads it as a proper name. The 'plural of excellence' (pluralis excellentiae) argument, sometimes likened to Elohim, fails here because Elohim is a fixed divine title, while machamaddim is not."
+                },
+                {
+                    "type": "subheader",
+                    "text": "4.2 Haggai 2:7"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "u-va'u chemdat kol-haggoyim. The book addresses the returned exiles rebuilding the Second Temple (520 BCE). Verse 8 immediately clarifies: 'The silver is mine, and the gold is mine, says YHWH of hosts.' The grammatical tension between singular chemdat and plural verb ba'u has led the Septuagint to translate ta eklekta ('the chosen things')—the treasures of nations brought as tribute, paralleling Isaiah 60:5. Reading chemdat as a singular personal messianic title is possible only by isolating verse 7 from verse 8. Even if read personally, the lexeme means 'desirable thing,' not a phonetic spelling of Muhammad."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Responsible philological conclusion: The H-M-D root illustrates common Semitic heritage and explains phonetic resonance across Hebrew and Arabic. It cannot bear the weight of a prophetic proof."
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "5",
+            "heading": "The Embrace in the Cave: Somatic Preparation",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Sahih al-Bukhari 3 narrates the beginning of revelation in Ghar Hira: the command Iqra ('Read/Recite'), the Prophet's response of being unlettered, and the triple ghatt (pressing/embracing). Classical commentary, notably Ibn Hajar al-Asqalani in Fath al-Bari, interprets the ghatt as somatic preparation to bear qaulan thaqilan (weighty speech, Q 73:5) and as demonstration that revelation is not self-generated. Later devotional elaborations about a centuries-long angelic longing during the Fatrah belong to Sufi literature (Hilyat al-Awliya) and should be distinguished from the canonical hadith text."
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "6",
+            "heading": "The Scribe in the Eastern Epic: Vyasa and Ganapati as Literary Trope",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "A cross-cultural parallel often invoked is the Mahabharata's account of Sage Vyasa dictating the epic to Ganapati (Ganesha) as scribe. Text-critically, this episode (Adi Parva 1.1.61-70) is absent from many northern recensions and is judged by V.S. Sukthankar's Critical Edition to be a late Puranic insertion (circa 8th-10th century CE), intended to incorporate the popular deity and to explain Ganesha's broken tusk."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "The mechanism is inverted relative to Qur'anic theology: Vyasa is author dictating his own composition. The interest lies not in non-authorship but in the motif of unbroken flow. Ganapati's condition 'my pen must not stop' and Vyasa's counter-condition 'you must understand before you write' generate the narrative device of kuta-shlokas (knot-verses), dense riddles inserted to gain composing time. As trope, it illustrates how cultures signal superhuman origin: the knowledge is too vast and too fast for normal composition, demanding a vessel of extraordinary capacity who may not edit."
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "number": "7",
+            "heading": "Conclusion: From Proof-Text to Comparative Motif",
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "If the aim is apologetic proof, the philological and exegetical arguments fail: Song 5:16 and Haggai 2:7 do not encode a name, and John 16:13 does not historically predict a 7th-century Arabian prophet. If the aim is comparative theology, the material is far more productive."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Across traditions, uninterrupted, verbatim transmission functions as a claim to authenticity. Islam institutionalizes it doctrinally: the Qur'an is preserved speech where even the command to speak is preserved. John 16:13 articulates it functionally: a true successor-speaker speaks only what he hears. The Mahabharata dramatizes it mythically: a pen that must not stop. Read together, they show a shared human concern: how to convince an audience that the mediator added nothing. That insight requires no etymological code to be meaningful."
+                }
+            ]
+        },
+        {
+            "type": "section",
+            "heading": "Bibliographic References",
+            "content": [
+                {
+                    "type": "list",
+                    "items": [
+                        "BDB Hebrew Lexicon",
+                        "HALOT",
+                        "Lane's Arabic-English Lexicon",
+                        "Nestle-Aland Novum Testamentum Graece",
+                        "Ibn Hajar, Fath al-Bari",
+                        "Sahih al-Bukhari",
+                        "Sukthankar et al., Mahabharata Critical Edition",
+                        "Brown, R.E., The Gospel According to John (Anchor Bible)"
+                    ]
+                }
+            ]
+        }
+    ],
+    "footer": {
+        "year": "2026",
+        "license": "Draft for publication. Comparative Theology / Semitic Philology."
     }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "2",
-   "heading": "Direct Speech and Inspired Narrative: Refining the Categories",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "Popular apologetics often opposes Qur'anic direct speech against Biblical indirect speech. This binary does not survive textual scrutiny. The Hebrew Bible contains extensive direct speech formulas—koh amar YHWH ('Thus says YHWH') occurs more than four hundred times—alongside explicit claims of verbatim dictation in Exodus 34:27, Jeremiah 36:4-32, and the oracular sections of the prophets. The New Testament likewise preserves both first-person divine speech (Revelation 2-3) and historiographical narrative (Luke 1:1-4)."
-    },
-    {
-     "type": "paragraph",
-     "text": "Similarly, Islamic theology distinguishes wahy matlu (recited revelation, the Qur'an) from wahy ghayr matlu (non-recited inspiration, including hadith). The Qur'an's distinctive claim, articulated in Ash'ari theology as Kalamullah ghayr makhluq, is not that only it contains divine speech, but that the entire text is defined as uncreated divine speech in Arabic sound and sense, with the Prophet acting as muballigh (transmitter) rather than author. The literary marker of this claim is the preservation of the command itself: the imperative Qul ('Say!') appearing over three hundred times, embedding the act of dictation within the dictation."
-    },
-    {
-     "type": "table",
-     "title": "Comparison of Paradigms",
-     "headers": [
-      "Paradigm",
-      "Definition of Text",
-      "Recipient Role",
-      "Authenticity Device"
-     ],
-     "rows": [
-      [
-       "Qur'anic Paradigm (Ash'ari)",
-       "God's speech",
-       "Memorizer and reciter",
-       "Embedded imperative and first-person divine voice ('I' / royal 'We')"
-      ],
-      [
-       "Biblical Paradigm (Historical-Critical)",
-       "theopneustos (2 Tim 3:16) through human genres, languages, and witnesses",
-       "Human witness / author",
-       "Prophetic formula, eyewitness claim, apostolic authority"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "3",
-   "heading": "John 16:13 and the Hermeneutics of Reception",
-   "content": [
-    {
-     "type": "blockquote",
-     "text": "'When the Spirit of truth comes, he will guide you into all truth; for he will not speak on his own, but whatever he hears he will speak, and he will declare to you the things that are to come.' (John 16:13, NRSV)."
-    },
-    {
-     "type": "subheader",
-     "text": "3.1 Historical-Christian Reading"
-    },
-    {
-     "type": "paragraph",
-     "text": "In the Farewell Discourse (John 14-16), the parakletos is identified in John 14:26 as 'the Holy Spirit, whom the Father will send in my name.' The promise is addressed to the disciples present, to remind them and guide them after Jesus' departure. The Spirit's not speaking 'on his own' is Johannine theology of intra-divine unity, not a prediction of a human prophet centuries later. This is the unanimous reading of Greek patristic and modern critical commentaries."
-    },
-    {
-     "type": "subheader",
-     "text": "3.2 Islamic Typological Reading"
-    },
-    {
-     "type": "paragraph",
-     "text": "Since the early Islamic period, some Muslim scholars (e.g., Ibn Ishaq, Ibn Qayyim al-Jawziyya in Hidayat al-Hayara) have read John 16:13 typologically. Qur'an 53:3-4 states, 'Nor does he speak from [his own] desire. It is not but revelation revealed.' The functional parallel—a messenger who repeats only what is heard—resonates with the Johannine description. Understood as qiyas (analogy) or reception history, this reading is theologically intelligible. Understood as historical-critical exegesis of John's authorial intent, it is anachronistic. A scholarly presentation must distinguish between what John meant and how later communities re-read him."
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "4",
-   "heading": "The Semitic Root H-M-D: Cognacy, Not Cryptography",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "The Proto-Semitic root *H-M-D yields Hebrew chamad (to desire, covet), chemdah (desire, delight), machmad (precious object, delight), and Arabic hamida (to praise), hamd (praise), and the passive participles mahmud, ahmad, muhammad (praised, most praised). The Brown-Driver-Briggs lexicon (BDB 326a) and HALOT record these as cognates sharing a semantic field of desirability and preciousness. Cognacy demonstrates language family relationship; it does not demonstrate prophetic encoding."
-    },
-    {
-     "type": "subheader",
-     "text": "4.1 Song of Songs 5:16"
-    },
-    {
-     "type": "paragraph",
-     "text": "Chikko mamtaqqim ve-khullo machamaddim: 'His palate is sweetness, and all of him is desirable' (literally, 'desirablenesses'). The context is a wasf, an erotic descriptive catalogue of the male lover's body (5:10-16) by the Shulamite woman. Machamaddim is an intensive plural abstract noun functioning as predicate. The Septuagint renders it holos epithymia ('wholly desire'). No Targum, Midrash, or medieval Jewish commentator (Rashi, Ibn Ezra) reads it as a proper name. The 'plural of excellence' (pluralis excellentiae) argument, sometimes likened to Elohim, fails here because Elohim is a fixed divine title, while machamaddim is not."
-    },
-    {
-     "type": "subheader",
-     "text": "4.2 Haggai 2:7"
-    },
-    {
-     "type": "paragraph",
-     "text": "u-va'u chemdat kol-haggoyim. The book addresses the returned exiles rebuilding the Second Temple (520 BCE). Verse 8 immediately clarifies: 'The silver is mine, and the gold is mine, says YHWH of hosts.' The grammatical tension between singular chemdat and plural verb ba'u has led the Septuagint to translate ta eklekta ('the chosen things')—the treasures of nations brought as tribute, paralleling Isaiah 60:5. Reading chemdat as a singular personal messianic title is possible only by isolating verse 7 from verse 8. Even if read personally, the lexeme means 'desirable thing,' not a phonetic spelling of Muhammad."
-    },
-    {
-     "type": "paragraph",
-     "text": "Responsible philological conclusion: The H-M-D root illustrates common Semitic heritage and explains phonetic resonance across Hebrew and Arabic. It cannot bear the weight of a prophetic proof."
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "5",
-   "heading": "The Embrace in the Cave: Somatic Preparation",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "Sahih al-Bukhari 3 narrates the beginning of revelation in Ghar Hira: the command Iqra ('Read/Recite'), the Prophet's response of being unlettered, and the triple ghatt (pressing/embracing). Classical commentary, notably Ibn Hajar al-Asqalani in Fath al-Bari, interprets the ghatt as somatic preparation to bear qaulan thaqilan (weighty speech, Q 73:5) and as demonstration that revelation is not self-generated. Later devotional elaborations about a centuries-long angelic longing during the Fatrah belong to Sufi literature (Hilyat al-Awliya) and should be distinguished from the canonical hadith text."
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "6",
-   "heading": "The Scribe in the Eastern Epic: Vyasa and Ganapati as Literary Trope",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "A cross-cultural parallel often invoked is the Mahabharata's account of Sage Vyasa dictating the epic to Ganapati (Ganesha) as scribe. Text-critically, this episode (Adi Parva 1.1.61-70) is absent from many northern recensions and is judged by V.S. Sukthankar's Critical Edition to be a late Puranic insertion (circa 8th-10th century CE), intended to incorporate the popular deity and to explain Ganesha's broken tusk."
-    },
-    {
-     "type": "paragraph",
-     "text": "The mechanism is inverted relative to Qur'anic theology: Vyasa is author dictating his own composition. The interest lies not in non-authorship but in the motif of unbroken flow. Ganapati's condition 'my pen must not stop' and Vyasa's counter-condition 'you must understand before you write' generate the narrative device of kuta-shlokas (knot-verses), dense riddles inserted to gain composing time. As trope, it illustrates how cultures signal superhuman origin: the knowledge is too vast and too fast for normal composition, demanding a vessel of extraordinary capacity who may not edit."
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "number": "7",
-   "heading": "Conclusion: From Proof-Text to Comparative Motif",
-   "content": [
-    {
-     "type": "paragraph",
-     "text": "If the aim is apologetic proof, the philological and exegetical arguments fail: Song 5:16 and Haggai 2:7 do not encode a name, and John 16:13 does not historically predict a 7th-century Arabian prophet. If the aim is comparative theology, the material is far more productive."
-    },
-    {
-     "type": "paragraph",
-     "text": "Across traditions, uninterrupted, verbatim transmission functions as a claim to authenticity. Islam institutionalizes it doctrinally: the Qur'an is preserved speech where even the command to speak is preserved. John 16:13 articulates it functionally: a true successor-speaker speaks only what he hears. The Mahabharata dramatizes it mythically: a pen that must not stop. Read together, they show a shared human concern: how to convince an audience that the mediator added nothing. That insight requires no etymological code to be meaningful."
-    }
-   ]
-  },
-  {
-   "type": "section",
-   "heading": "Bibliographic References",
-   "content": [
-    {
-     "type": "list",
-     "items": [
-      "BDB Hebrew Lexicon",
-      "HALOT",
-      "Lane's Arabic-English Lexicon",
-      "Nestle-Aland Novum Testamentum Graece",
-      "Ibn Hajar, Fath al-Bari",
-      "Sahih al-Bukhari",
-      "Sukthankar et al., Mahabharata Critical Edition",
-      "Brown, R.E., The Gospel According to John (Anchor Bible)"
-     ]
-    }
-   ]
-  }
- ],
- "footer": {
-  "year": "2026",
-  "license": "Draft for publication. Comparative Theology / Semitic Philology."
- }
 }
