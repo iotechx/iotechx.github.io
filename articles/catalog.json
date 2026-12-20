@@ -135,15 +135,6 @@
         "year": "2026"
     },
     {
-        "id": "architecture-reference-textbook",
-        "type": "json",
-        "file": "articles/thesis_architecture-reference-textbook.json",
-        "category": "Reference Text",
-        "title": "The Architecture of the Unnamable: Reference Textbook",
-        "summary": "The PDF reference edition accompanying the monograph on semiotic projection and ontology.",
-        "year": "2026"
-    },
-    {
         "id": "cosmic-arc-of-symbols",
         "type": "json",
         "file": "articles/thesis_cosmic-arc-of-symbols.json",
