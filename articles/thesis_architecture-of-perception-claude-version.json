@@ -1,0 +1,1003 @@
+{
+ "metadata": {
+  "journal": "Journal of Consciousness & Metaphysics",
+  "articleType": "Research Thesis",
+  "title": "The Architecture of Perception: Illusions as Mismatched Geometry in the Fabric of Reality",
+  "subtitle": "Executive Overview, Foundational Axioms, and Mathematical Formulation of Filter Theory and Samādhi",
+  "date": "2026",
+  "authors": [
+   {
+    "name": "IOTechX Epistemology Lab",
+    "url": "https://iotechx.github.io/"
+   }
+  ],
+  "affiliation": "Independent Research Network",
+  "fields": [
+   {
+    "name": "Epistemology",
+    "url": "https://en.wikipedia.org/wiki/Epistemology"
+   },
+   {
+    "name": "Advaita Vedānta",
+    "url": "https://en.wikipedia.org/wiki/Advaita_Vedanta"
+   },
+   {
+    "name": "Signal Processing",
+    "url": "https://en.wikipedia.org/wiki/Signal_processing"
+   },
+   {
+    "name": "Information Theory",
+    "url": "https://en.wikipedia.org/wiki/Information_theory"
+   },
+   {
+    "name": "Philosophy of Mind",
+    "url": "https://en.wikipedia.org/wiki/Philosophy_of_mind"
+   }
+  ],
+  "abstract": "Human perception operates as a continuous decoding engine that attempts to reconstruct an underlying, undivided state of reality. The central axiom of this monograph is that observation itself is the root cause of illusion: any act of observation requires a bounded point of view, a division between observer and observed, and a selective filter. We formalise this claim as Filter Theory. Reality is modelled as a continuous field f(x); an observer is modelled as a windowing operator w(x - x_i) centred at a bounded location x_i; and an observation is the filtered fragment S_i = f(x) · w(x - x_i). Primary (Level 1) illusion is the unexamined identification S_i ≡ f(x). Secondary (Level 2) illusion arises when fragments produced by non-identical filters are stitched together: the resulting boundary mismatch, the cognitive delta Δ, is shown to vanish for all fields if and only if the filters coincide on their overlap. We connect the framework to the Nyquist-Shannon sampling theorem, the time-frequency uncertainty principle, rate-distortion theory, the quantum measurement problem, and the classical Advaita Vedānta text Dṛg-Dṛśya-Viveka, and we derive a four-step deconstruction protocol whose limiting state (w → 1, Δ → 0) is identified with the contemplative state of samādhi. Throughout, we distinguish carefully between results that are mathematical consequences of the model, analogies to established theories, and metaphysical postulates, and we close with an explicit empirical programme and a statement of limitations.",
+  "keywords": [
+   "Filter Theory",
+   "Dṛg-Dṛśya-Viveka",
+   "Upādhi",
+   "Cognitive Delta",
+   "Samādhi",
+   "Signal Processing",
+   "Advaita Vedānta"
+  ]
+ },
+ "content": [
+  {
+   "type": "section",
+   "number": "1",
+   "heading": "Introduction",
+   "content": [
+    {
+     "type": "subheader",
+     "text": "1.1 Motivation"
+    },
+    {
+     "type": "paragraph",
+     "text": "Traditional models of cognition, and the many self-help and therapeutic systems built upon them, pose the question: How can we avoid illusion while observing? The framework developed here inverts that question and asks a more radical one: Is observation itself the primary illusion?"
+    },
+    {
+     "type": "paragraph",
+     "text": "Observation cannot occur in a vacuum. To observe anything, an observer must (i) assert a bounded location from which the observation is made, (ii) create a conceptual and spatial duality between the observer and the observed, and (iii) admit information only through a selective mechanism. Each of these is a restriction imposed on an otherwise seamless field. All secondary cognitive errors, including psychological strain, dogma, ideology and systemic delusion, are then cascade errors stemming from this initial act of separation."
+    },
+    {
+     "type": "subheader",
+     "text": "1.2 Contributions"
+    },
+    {
+     "type": "list",
+     "items": [
+      "(C1) A formal model. We define reality, the observer-filter and the observed fragment in a single operator formalism (Section 3) and state the axioms on which the theory rests.",
+      "(C2) Two precise results. We prove (Proposition 1) that a family of filtered fragments recovers the whole if and only if the filters form a partition of unity, which finite, bounded observers cannot satisfy; and (Proposition 2) that the boundary-mismatch error Δ vanishes for all fields if and only if the two filters agree on their overlap.",
+      "(C3) A cross-disciplinary mapping. We relate the model to sampling theory, uncertainty principles, rate-distortion theory, quantum measurement and to the classical Advaita analysis of dṛg (seer) and dṛśya (seen) (Sections 7 and 9).",
+      "(C4) A deconstruction protocol. We state a four-step procedure and a daily four-question inquiry, and define samādhi in the model's terms (Sections 8 and 10).",
+      "(C5) An empirical programme and an honest account of limits. We list testable consequences and the model's self-referential and epistemic limitations (Sections 11 and 12)."
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "1.3 Epistemic status of the claims"
+    },
+    {
+     "type": "paragraph",
+     "text": "Because this work crosses mathematics, cognitive science and contemplative philosophy, we label each major statement by status:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "[M] Mathematical result: follows deductively from the stated definitions.",
+      "[A] Analogy: a structural correspondence with an established theory; it is not a claim of identity.",
+      "[P] Postulate or metaphysical thesis: assumed, not derived, and accepted or rejected on philosophical grounds."
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "1.4 Organisation"
+    },
+    {
+     "type": "paragraph",
+     "text": "Section 2 reviews related work. Section 3 sets out the formal framework. Sections 4–6 develop primary and secondary illusion. Section 7 gives the signal-processing and information-theoretic analogies. Section 8 presents the deconstruction protocol. Section 9 grounds the framework in Dṛg-Dṛśya-Viveka. Section 10 gives the practical inquiry. Sections 11–13 cover the empirical programme, limitations and conclusions. Appendices collect the formulas, a glossary, and an English rendering of the Malayalam synthesis that accompanied the original draft."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "2",
+   "heading": "Background and Related Work",
+   "content": [
+    {
+     "type": "subheader",
+     "text": "2.1 Filter and reduction-valve theories of mind"
+    },
+    {
+     "type": "paragraph",
+     "text": "The idea that the brain and senses restrict rather than produce awareness has a long lineage. Bergson (1911) argued that perception selects from a wider field only what is useful for action. James (1898) proposed that the brain transmits, and thereby limits, a larger consciousness, and Huxley (1954) popularised the notion of the brain as a \"reducing valve\". Filter Theory is in this tradition but differs in being stated as an explicit operator model with quantitative consequences."
+    },
+    {
+     "type": "subheader",
+     "text": "2.2 Constructive perception and interface theories"
+    },
+    {
+     "type": "paragraph",
+     "text": "In critical philosophy, Kant (1781) distinguished phenomena, as they appear under the forms of sensibility and understanding, from things in themselves. In contemporary work, Hoffman (2019) argues, using evolutionary game theory, that perceptual systems evolve to track fitness rather than veridical structure, so that perception is an interface rather than a window. Metzinger (2003) analyses the phenomenal self as a transparent model. Predictive-processing accounts (Friston, 2010) treat perception as inference under a generative model. Each of these converges on the thesis that perception is an active, model-laden reconstruction; Filter Theory adds a specific geometric account of why reconstructions from several observers fail to match."
+    },
+    {
+     "type": "subheader",
+     "text": "2.3 Cognitive dissonance"
+    },
+    {
+     "type": "paragraph",
+     "text": "Psychological tension arising from inconsistent cognitions was systematised by Festinger (1957). In our terminology, dissonance is the experiential correlate of the cognitive delta Δ (Section 6); the model supplies a geometric interpretation, namely that the inconsistency lies at the boundaries of fragments produced by different filters."
+    },
+    {
+     "type": "subheader",
+     "text": "2.4 Signal processing and information theory"
+    },
+    {
+     "type": "paragraph",
+     "text": "Windowing is a standard tool in harmonic analysis (Harris, 1978; Gabor, 1946). Sampling and reconstruction are governed by the Nyquist-Shannon theory (Nyquist, 1928; Shannon, 1949); the limits of simultaneous time and frequency concentration by the Slepian-Landau-Pollak theory (Slepian and Pollak, 1961); lossy compression by rate-distortion theory (Shannon, 1959; Cover and Thomas, 2006). We use these as formal analogues for the structure of cognitive filtering."
+    },
+    {
+     "type": "subheader",
+     "text": "2.5 Quantum measurement"
+    },
+    {
+     "type": "paragraph",
+     "text": "In the standard formalism, a quantum state evolves unitarily until a measurement, which requires a partition (the Heisenberg \"cut\") between system and apparatus (von Neumann, 1932). Decoherence explains the appearance of classical outcomes through environmental entanglement (Zurek, 2003). We use the measurement problem only as an analogy for the dependence of an outcome on the cut."
+    },
+    {
+     "type": "subheader",
+     "text": "2.6 Advaita Vedānta and contemplative practice"
+    },
+    {
+     "type": "paragraph",
+     "text": "Advaita Vedānta holds that the ultimate reality is non-dual consciousness (Brahman), and that the apparent multiplicity of subject and object arises through limiting adjuncts (upādhi); see Deutsch (1969) and Potter (1981) for scholarly introductions. The short treatise Dṛg-Dṛśya-Viveka, traditionally attributed to Śaṅkara (an attribution not secure on historical grounds), analyses the distinction between seer and seen (Nikhilananda, 1931). Samādhi is treated in the Yoga Sutras of Patañjali (Bryant, 2009). We take these texts as a conceptual source, not as empirical evidence."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "3",
+   "heading": "Formal Framework",
+   "content": [
+    {
+     "type": "subheader",
+     "text": "3.1 Primitive objects"
+    },
+    {
+     "type": "paragraph",
+     "text": "Definition 1 (Reality field). The reality field is a function f : ℝ → ℝ (or, more generally, f : ℝ^n → ℝ^m), assumed locally integrable and continuously differentiable where required. It is undivided: it carries no internal boundaries, no distinguished centre and no internal friction. In Advaita terminology it corresponds to Akhandam (the undivided) and, as seer, to Dṛg."
+    },
+    {
+     "type": "paragraph",
+     "text": "Definition 2 (Observer-filter). An observer-filter centred at x_i ∈ ℝ is a measurable, bounded function w_i(x) = w(x - x_i), 0 ≤ w_i ≤ 1, called the windowing function. It encodes the physical sense organs, cognitive structures, conditioning, beliefs and language of the observer. It corresponds to upādhi, the limiting adjunct."
+    },
+    {
+     "type": "paragraph",
+     "text": "Definition 3 (Observed fragment). The fragment observed through w_i is S_i(x) = f(x) · w(x - x_i). It corresponds to Dṛśyam, the seen."
+    },
+    {
+     "type": "equation",
+     "equation": "S_i(x) = f(x) \\cdot w(x - x_i)",
+     "label": "(1)"
+    },
+    {
+     "type": "paragraph",
+     "text": "Definition 4 (Reconstruction and cognitive delta). Given two fragments S_i, S_j with overlap Ω_ij = supp w_i ∩ supp w_j, the mind forms a reconstruction f̂ = T_ij(S_i, S_j) via a transformation T_ij. The cognitive delta of the pair is the boundary mismatch:"
+    },
+    {
+     "type": "equation",
+     "equation": "\\Delta_{ij} = \\|\\nabla S_i - T(\\nabla S_j)\\|_{L^2(\\Omega_{ij})}",
+     "label": "(2)"
+    },
+    {
+     "type": "subheader",
+     "text": "3.2 Axioms"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Axiom 1 (Undivided source [P]). There exists an undivided field f whose internal friction is identically zero.",
+      "Axiom 2 (Observation requires a filter [P]). Any observation of f is mediated by some observer-filter w_i ≢ 1 centred at a bounded location x_i, so that what is observed is S_i and never f itself.",
+      "Axiom 3 (Position-dependence [P]). Distinct observers occupy distinct centres and generally possess distinct filters, w_i ≠ w_j.",
+      "Axiom 4 (Cost of boundaries [P]). Maintaining a boundary or a forced match between incompatible fragments requires a continuous supply of energy (metabolic, psychological or egoic), and this cost increases with the mismatch."
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "3.3 Operational causal chain"
+    },
+    {
+     "type": "list",
+     "items": [
+      "1. Continuous reality f(x): the undivided, self-consistent field.",
+      "2. Observation as filter w(x - x_i): the bounded point of view introduced at x_i.",
+      "3. Filtered fragment S_i = f(x) · w(x - x_i).",
+      "4. Mismatched interlocks: the attempt to stitch incompatible fragments S_i, S_j.",
+      "5. Cognitive delta Δ: the mathematical error signal of boundary mismatch, experienced as friction, anxiety and dogma."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "4",
+   "heading": "Primary Illusion: Observation as a Filter Function",
+   "content": [
+    {
+     "type": "subheader",
+     "text": "4.1 The three artificial constructs"
+    },
+    {
+     "type": "paragraph",
+     "text": "Classical epistemology often treats perception as a passive window onto an external reality. Filter Theory instead treats perception as an active manufacturing of separation. To observe any object or state, three conditions must be instantiated simultaneously:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "1. A bounded point x_i: the assertion of a spatial, temporal or egoic location (\"I am located here\").",
+      "2. A primary separation: the creation of duality (\"the observed is over there, distinct from me\").",
+      "3. A filtering function w(x): an admission mechanism that accepts only specific frequencies or parameters."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "The moment an observer asserts \"I see\", a boundary is imposed where there was none, duality where there was unity, and selection where there was completeness. The filter w(x) is not a neutral instrument that allows reality to be seen; in this model it is precisely what conceals reality while appearing to display it."
+    },
+    {
+     "type": "subheader",
+     "text": "4.2 Mathematical formulation of perception"
+    },
+    {
+     "type": "table",
+     "title": "Table 1: Symbols of Filter Theory and their Advaita correspondents",
+     "headers": [
+      "Symbol",
+      "Meaning in the model",
+      "Advaita correspondent"
+     ],
+     "rows": [
+      [
+       "f(x)",
+       "Continuous underlying reality: undivided, self-consistent, infinite, free of internal boundaries",
+       "Akhandam; Dṛg; Brahman"
+      ],
+      [
+       "w(x - x_i)",
+       "Observer's windowing function: eye, sense organs, cognitive structures, conditioning, beliefs, language, centred at x_i",
+       "Upādhi"
+      ],
+      [
+       "x_i",
+       "Centre of observation: the spatial, mental or egoic point of view",
+       "Ahamkāra (ego-sense) as the causal-level centre"
+      ],
+      [
+       "S_i",
+       "Observed fragment: always a localised product of reality and filter",
+       "Dṛśyam"
+      ],
+      [
+       "Δ",
+       "Boundary mismatch between fragments from different filters",
+       "Avidyā-generated friction"
+      ]
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "4.3 Parallels in Advaita and quantum mechanics [A]"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Advaita Vedānta (upādhi). Consciousness (cit) adopts a limiting adjunct, the mind, in order to perceive. In seeing through an upādhi, the undivided Brahman appears divided into subject and object.",
+      "Quantum measurement. A quantum system remains in a coherent superposition until measured; measurement requires a cut between observer and system, and the cut influences which outcome is observed (von Neumann, 1932; Zurek, 2003)."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "These are structural analogies: in both, the partition into observer and observed is a precondition of an observation and shapes its result. We do not claim that quantum measurement entails Advaita, or conversely."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "5",
+   "heading": "Topology of Separation and Fragmented Sampling",
+   "content": [
+    {
+     "type": "paragraph",
+     "text": "Prior to observation, reality exists as a continuous field f(x) without edges, centre points or internal friction (Δ = 0). Once observation occurs, reality is fragmented into a collection of localised samples:"
+    },
+    {
+     "type": "equation",
+     "equation": "\\text{Observed Domain} = \\{S_1, S_2, S_3, \\dots, S_n\\}",
+     "label": "(3)"
+    },
+    {
+     "type": "paragraph",
+     "text": "Each fragment S_i carries the indelible imprint of the specific filter w(x - x_i) that generated it."
+    },
+    {
+     "type": "subheader",
+     "text": "5.1 The cup and the ocean"
+    },
+    {
+     "type": "paragraph",
+     "text": "Dip a cup into the ocean. The water in the cup is authentic ocean water with exactly the sea's chemical composition. Yet the rigid geometry of the cup (the filter) induces the illusion that the ocean itself is cup-shaped, bounded and isolated. If several observers dip differently shaped cups, each holds authentic water, but the container shapes differ. Attempting to reassemble the ocean by stitching the shapes of the cups together is impossible, because their boundary geometries do not match. The content is genuine; the boundary is the artefact."
+    },
+    {
+     "type": "subheader",
+     "text": "5.2 Three structural properties of filters"
+    },
+    {
+     "type": "list",
+     "items": [
+      "1. Band-limiting. A filter admits only a narrow band of the available information. The human eye responds only to electromagnetic wavelengths of roughly 400–700 nm, and the mind admits only concepts that align with its established cognitive structures.",
+      "2. Position-dependency. A filter is anchored at x_i. Personal history, physical body, trauma, culture and language fix the coordinates of x_i. Two observers at x_i and x_j sample the same f(x) yet produce fragments S_i ≠ S_j; each, on the strength of an authentic sample, may claim absolute truth.",
+      "3. Energy consumption. A boundary does not maintain itself. Continuous metabolic, psychological and egoic energy is expended in asserting \"I am this bounded self, and not that\" (Axiom 4)."
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "5.3 Inequality of the sum and the whole"
+    },
+    {
+     "type": "paragraph",
+     "text": "Proposition 1 (Recoverability of the whole from fragments [M]). Let w_1, ..., w_n ∈ L^∞(ℝ) and W = Σ_{i=1}^n w_i. Then Σ_{i=1}^n ∫_ℝ S_i(x) dx = ∫_ℝ f(x) dx for every f ∈ L^1(ℝ) if and only if W(x) = 1 for almost every x (that is, {w_i} is a partition of unity)."
+    },
+    {
+     "type": "paragraph",
+     "text": "Proof. We have Σ_i ∫ S_i = ∫ f W, so the identity is equivalent to ∫ f(1 - W) = 0 for all f ∈ L^1. If W = 1 this holds trivially. Conversely, suppose 1 - W ≠ 0 on a set of positive measure; then there is a bounded set A of positive measure on which 1 - W has a fixed sign and |1 - W| ≥ ε > 0. Taking f = 1_A gives ∫ f(1 - W) ≠ 0, a contradiction."
+    },
+    {
+     "type": "paragraph",
+     "text": "Corollary 1. If every w_i has bounded support (a finite observer with a bounded point of view) and n < ∞, then W vanishes outside a bounded set, so W ≠ 1 on a set of infinite measure, and there exist fields f whose integral cannot be recovered from the fragments."
+    },
+    {
+     "type": "paragraph",
+     "text": "Remark 1 (Relation to the transparent filter). The special case n = 1, w ≡ 1 is the transparent filter: no window, no isolated observer, no separation. The original statement of the theory, \"the sum equals the integral if and only if w = 1 everywhere\", is the one-observer instance of Proposition 1."
+    },
+    {
+     "type": "paragraph",
+     "text": "Definition 5 (Level 1 illusion). Level 1 illusion is the unexamined belief that S_i = f(x), the mistaking of a filtered fragment for the whole."
+    },
+    {
+     "type": "paragraph",
+     "text": "Remark 2 (Beyond multiplicative windows). The multiplicative model (1) is the simplest member of a larger class S_i = 𝒲_i[f] in which 𝒲_i is a (possibly nonlinear, noisy or history-dependent) operator representing the entire sensory-cognitive pipeline."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "6",
+   "heading": "Secondary Illusion: Mismatched Interlocks and Cognitive Delta",
+   "content": [
+    {
+     "type": "paragraph",
+     "text": "If Level 1 illusion is the root of perception, Level 2 illusion is the tangled tree that grows from it. Once consciousness possesses multiple fragments S_i, S_j, the mind attempts to reconstruct the continuous field through a transformation T_ij:"
+    },
+    {
+     "type": "equation",
+     "equation": "\\hat{f}(x) = T_{ij}(S_i, S_j)",
+     "label": "(4)"
+    },
+    {
+     "type": "subheader",
+     "text": "6.1 Truth condition versus illusion condition"
+    },
+    {
+     "type": "equation",
+     "equation": "\\nabla S_i = T(\\nabla S_j) \\implies \\Delta = 0 \\quad \\text{(Truth condition: zero friction)}",
+     "label": "(5)"
+    },
+    {
+     "type": "equation",
+     "equation": "\\|\\nabla S_i - T(\\nabla S_j)\\| = \\Delta \\neq 0 \\quad \\text{(Illusion condition)}",
+     "label": "(6)"
+    },
+    {
+     "type": "paragraph",
+     "text": "Proposition 2 (Mismatch characterisation [M]). Let Ω = Ω_ij be a bounded, connected open interval, let w_i, w_j ∈ C^1(Ω), and let T = id. Then: (a) ∇S_i - ∇S_j = ∇(f(w_i - w_j)) on Ω, hence Δ_ij = 0 for a given f ∈ C^1(Ω) if and only if f(w_i - w_j) is constant on Ω. (b) Δ_ij = 0 for every f ∈ C^1(Ω) if and only if w_i = w_j on Ω."
+    },
+    {
+     "type": "paragraph",
+     "text": "Proof. (a) By linearity, ∇S_i - ∇S_j = ∇(S_i - S_j) = ∇(f(w_i - w_j)). Its L^2(Ω) norm vanishes iff the derivative vanishes a.e., i.e. iff the continuous function f(w_i - w_j) is constant on the interval Ω. (b) If w_i = w_j on Ω the difference is identically 0. Conversely, put g = w_i - w_j. Taking f ≡ 1 in (a) shows g is a constant c; taking f(x) = x gives f g = c x, which is constant on Ω only if c = 0."
+    },
+    {
+     "type": "paragraph",
+     "text": "A worked example. For the field and the two Gaussian filters of Figure 2, the overlap region [3, 5] yields (numerically, with T = id) Δ_12 ≈ 1.78."
+    },
+    {
+     "type": "subheader",
+     "text": "6.2 The nature and phenomenology of delta"
+    },
+    {
+     "type": "paragraph",
+     "text": "In human psychological experience, Δ is hypothesised to manifest as:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "cognitive dissonance and inner contradiction (Festinger, 1957);",
+      "the compulsive need to rationalise, justify and tell self-serving stories;",
+      "psychological strain, chronic anxiety and hypervigilance;",
+      "the demand for rigid external beliefs, dogmas and ideologies to hold conflicting worldviews together."
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "6.3 Mechanics of forced interlocking"
+    },
+    {
+     "type": "list",
+     "items": [
+      "1. Mechanical deformation. The observer alters or suppresses the edges of S_i to fit S_j. Psychologically this corresponds to selective denial, self-deception and compartmentalisation.",
+      "2. Continuous energy supply. Postulate 1 (Cost of forced interlock [P]): The power required to hold a forced match between fragments is an increasing function of the mismatch; in the simplest model E_ij = κ Δ_ij^2 with a coupling constant κ > 0 characteristic of the observer. Total cost is E = Σ_{i<j} E_ij.",
+      "3. Cascade errors. Proposition 3 (Error cascade [M]): Let the exact sequential reconstruction be f_k* = T_k(f_{k-1}*, S_k) and the deformed one be f̂_k = T_k(f̂_{k-1}, S_k) + η_k, with common start f̂_0 = f_0*, where ||η_k|| ≤ ε_k. Suppose each T_k is L-Lipschitz in its first argument and put e_k = ||f̂_k - f_k*||. Then e_n ≤ Σ_{k=1}^n L^{n-k} ε_k. If L > 1 and ε_k ≥ ε > 0, the bound grows geometrically with n, whereas for L < 1 and ε_k ≤ ε it stays below ε / (1 - L)."
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "6.4 Truth versus illusion: summary"
+    },
+    {
+     "type": "table",
+     "title": "Table 2: Comparison of the truth condition and the illusion condition",
+     "headers": [
+      "Dimension",
+      "Truth (w = 1)",
+      "Illusion (Δ ≠ 0)"
+     ],
+     "rows": [
+      [
+       "Filter state",
+       "Transparent / unbounded (w = 1)",
+       "Opaque / windowed (w_i ≠ w_j)"
+      ],
+      [
+       "Boundary fit",
+       "Seamless: ∇S_i = T(∇S_j)",
+       "Mismatched: ||∇S_i - T(∇S_j)|| = Δ"
+      ],
+      [
+       "Energy required",
+       "Zero energy; effortless",
+       "High energy; dogma; force"
+      ],
+      [
+       "Psychological state",
+       "Relaxation; samādhi; peace",
+       "Cognitive dissonance; anxiety"
+      ],
+      [
+       "Structural effect",
+       "Undivided whole f(x)",
+       "Fragmented cascades f̂(x)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "7",
+   "heading": "Signal-Processing and Information-Theoretic Analogies",
+   "content": [
+    {
+     "type": "paragraph",
+     "text": "The limitations of perception can be modelled with standard results from signal processing and information theory. Throughout this section the statements about mathematics are theorems [M] and the identification of cognition with the mathematical objects is an analogy [A]."
+    },
+    {
+     "type": "subheader",
+     "text": "7.1 Nyquist-Shannon sampling"
+    },
+    {
+     "type": "paragraph",
+     "text": "A signal g whose Fourier transform is supported in [-B, B] is determined by its samples at rate f_s > 2B (the Nyquist condition); exact reconstruction uses the Whittaker-Shannon interpolation formula and in principle requires infinitely many samples on an unbounded domain (Nyquist, 1928; Shannon, 1949). Real observers sample on a bounded domain at a finite rate, and a physical field need not be band-limited at all. Hence perfect reconstruction of f from an observer's sensory and mental samples is not guaranteed and, for unbounded-bandwidth f, impossible by design."
+    },
+    {
+     "type": "subheader",
+     "text": "7.2 Windowing, uncertainty and the capacity of a filter"
+    },
+    {
+     "type": "paragraph",
+     "text": "Multiplication in space corresponds to convolution in frequency: Ŝ_i = f̂ * ŵ_i. Spectral leakage: A spatially bounded window cannot have a compactly supported spectrum (Paley-Wiener theorem). Finite capacity: For signals effectively concentrated on an interval of length T and a band of width 2B, the number of degrees of freedom is approximately 2BT + 1 (Slepian and Pollak, 1961). A bounded observer therefore has a finite-dimensional view of an infinite-dimensional field."
+    },
+    {
+     "type": "subheader",
+     "text": "7.3 The mind as a lossy codec"
+    },
+    {
+     "type": "paragraph",
+     "text": "In rate-distortion theory, for a memoryless Gaussian source of variance σ^2 under squared-error distortion, the minimum achievable distortion at rate R bits per sample is:"
+    },
+    {
+     "type": "equation",
+     "equation": "D(R) = \\sigma^2 2^{-2R}",
+     "label": "(7)"
+    },
+    {
+     "type": "paragraph",
+     "text": "which is strictly positive for every finite R and tends to zero only as R → ∞ (Shannon, 1959; Cover and Thomas, 2006). Efficiency is vital for biological survival, but efficiency is not truth. Wisdom is not the construction of a better codec but the knowledge that one is using a codec."
+    },
+    {
+     "type": "subheader",
+     "text": "7.4 Summary of analogies"
+    },
+    {
+     "type": "table",
+     "title": "Table 3: Cross-disciplinary correspondences",
+     "headers": [
+      "Domain",
+      "Established result",
+      "Role in Filter Theory"
+     ],
+     "rows": [
+      [
+       "Sampling theory",
+       "f_s > 2B suffices for band-limited signals; infinite samples for exact reconstruction",
+       "Finite sampling of a rich field yields an irreducible error Δ"
+      ],
+      [
+       "Uncertainty / windows",
+       "No nonzero function is both time- and band-limited; capacity ≈ 2BT",
+       "A bounded observer sees a finite-dimensional subspace"
+      ],
+      [
+       "Rate-distortion",
+       "D(R) > 0 for finite R",
+       "Compression is lossy; efficiency ≠ truth"
+      ],
+      [
+       "Quantum measurement",
+       "Outcome depends on system-apparatus cut",
+       "Observer-observed partition shapes what is seen"
+      ],
+      [
+       "Cognitive dissonance",
+       "Inconsistency among cognitions produces tension",
+       "Δ ≠ 0 at fragment boundaries"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "8",
+   "heading": "Deconstruction: The Four-Step Protocol to Samādhi",
+   "content": [
+    {
+     "type": "subheader",
+     "text": "8.1 The four steps"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Step 1. Identify w(x). Locate and name the active filter. Shift the inquiry from \"What am I seeing?\" to \"Through what filter am I seeing?\" A filter that is seen loses its power to blind.",
+      "Step 2. Cease force (neti neti). Stop supplying energy to hold mismatched edges together. Apply the classical Vedāntic negation neti neti (\"not this, not this\"). Reduce E = κ Δ^2 by ceasing to enforce the match.",
+      "Step 3. Decouple S_i. Allow fragments S_i and S_j to separate naturally and rest in the unstitched state. The initial vertigo or groundlessness is an accurate perception of the dissolution of the artificial ground.",
+      "Step 4. Re-align w → 1 by non-observation. As effort and force are withdrawn, the filter relaxes. f(x) is disclosed when the blocking mechanism ceases."
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "8.2 Definition of samādhi in the model"
+    },
+    {
+     "type": "paragraph",
+     "text": "Definition 6 (Samādhi, model sense [P]). Samādhi is the limiting state of complete filter relaxation: w ≡ 1, x_i dissolved, S_i = f(x), Δ ≡ 0, E = 0, a state characterised by zero friction, zero effort and total transparency."
+    },
+    {
+     "type": "subheader",
+     "text": "8.3 The equation of liberation"
+    },
+    {
+     "type": "equation",
+     "equation": "w(x) \\to 1 \\implies S_i \\to f(x), \\quad \\Delta \\to 0",
+     "label": "(8)"
+    },
+    {
+     "type": "paragraph",
+     "text": "Proposition 4 (Limit of liberation [M]). Let f ∈ C^1(ℝ) and let w^(λ) ∈ C^1(ℝ), 0 ≤ w^(λ) ≤ 1, be a family of windows such that, as λ → ∞, w^(λ) → 1 and ∇w^(λ) → 0 locally uniformly (for example w^(λ)(x) = e^{-(x-x_i)^2 / 2λ^2}). Then S^(λ) = f w^(λ) → f and ∇S^(λ) → ∇f locally uniformly. Consequently, for two such families centred at distinct x_i, x_j, the mismatch Δ_ij over any fixed bounded overlap tends to 0."
+    },
+    {
+     "type": "subheader",
+     "text": "8.4 Decoding pipeline and edge geometry"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Truth (complementary edges, w = 1): The edge of S_1 fits the edge of S_2 seamlessly; no force is required and energy expenditure is zero.",
+      "Illusion (non-matching edges, w_1 ≠ w_2): The edge of S_1 diverges from the edge of S_2; the resulting gap is Δ, representing boundary failure and psychological resistance."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "9",
+   "heading": "Classical Foundations: Dṛg-Dṛśya-Viveka as Filter Theory",
+   "content": [
+    {
+     "type": "subheader",
+     "text": "9.1 Core principle and equation mapping"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Dṛśyam (the seen): the bounded, changing, filtered fragment S_i = f(x) · w(x - x_i).",
+      "Dṛg (the seer): the unbounded, unchanging, filter-less continuous reality f(x).",
+      "Viveka (discrimination): the clear discernment that separates Dṛg from Dṛśyam.",
+      "Upādhi (limiting adjunct): the filter w(x) that makes the infinite Dṛg appear as a finite Dṛśyam."
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "9.2 Three hierarchical levels of Dṛśyam"
+    },
+    {
+     "type": "table",
+     "title": "Table 4: Hierarchical levels of the seen, and the residue of elimination",
+     "headers": [
+      "Level",
+      "Sanskrit term",
+      "Filter-Theory object"
+     ],
+     "rows": [
+      [
+       "Gross",
+       "Sthūla dṛśyam",
+       "Fragments S_i of the physical environment"
+      ],
+      [
+       "Subtle",
+       "Sūkṣma dṛśyam",
+       "Thoughts, emotions and the filter w(x) itself"
+      ],
+      [
+       "Causal",
+       "Kāraṇa dṛśyam",
+       "The centre x_i (act of identification)"
+      ],
+      [
+       "Residue",
+       "Dṛg",
+       "The field f(x) as unobserved knower"
+      ]
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "9.3 The negative equation of viveka"
+    },
+    {
+     "type": "equation",
+     "equation": "X \\in \\mathcal{O} \\implies X \\neq \\text{Dṛg}",
+     "label": "(9)"
+    },
+    {
+     "type": "paragraph",
+     "text": "Applied successively: body is observable ⇒ body ≠ Dṛg; thought is observable ⇒ thought ≠ Dṛg; filter w(x) is observable ⇒ w(x) ≠ Dṛg; centre x_i is observable ⇒ x_i ≠ Dṛg; ego (\"I am the seer\") is observable ⇒ ego ≠ Dṛg. What remains is the self-luminous (svayam-prakāśa) unobserved knower, Dṛg, identified in the model with f(x)."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "10",
+   "heading": "Practical Sādhanā and the Dynamics of Grace",
+   "content": [
+    {
+     "type": "subheader",
+     "text": "10.1 The daily four-question inquiry"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Q1. What is being seen right now? (Kim dṛśyam?) Recognise the anxiety or thought as a fragment S_i.",
+      "Q2. Through what filter is it being seen? (Kena upādhinā dṛśyam?) Recognise the filter w(x - x_i) as Dṛśyam.",
+      "Q3. Where is the centre that claims to see? (Kutra x_i?) Recognise the centre x_i itself as a sensation or appearance, hence Dṛśyam.",
+      "Q4. What knows all three? (Kim dṛk?) Rest as the unobserved knower: be Dṛg."
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "10.2 Intended results"
+    },
+    {
+     "type": "list",
+     "items": [
+      "The fragment S_i remains but is no longer mistaken for total reality f(x).",
+      "The filter w(x) is recognised as a functional tool, not an identity.",
+      "The centre x_i dissolves from an absolute identity into a transient appearance.",
+      "Δ collapses as energy is withdrawn from holding mismatched edges (Postulate 1)."
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "10.3 Divine grace (anugraha) and vertigo as revelation"
+    },
+    {
+     "type": "paragraph",
+     "text": "Within Filter Theory, grace (anugraha) is reinterpreted as the unearned availability of w = 1: continuous reality f(x) disclosing itself through the filter despite the active presence of w(x). When the centre x_i is observed as Dṛśyam, the perceived ground of identity vanishes. The ensuing vertigo is a disclosure of the \"groundless ground\" of Dṛg."
+    },
+    {
+     "type": "blockquote",
+     "text": "Remark 5 (Safety note). Because the protocol may provoke strong feelings of groundlessness or derealisation, practitioners with a history of dissociation, psychosis or severe anxiety should engage only with qualified clinical or contemplative guidance. This framework is a philosophical model and is not a medical or therapeutic treatment."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "11",
+   "heading": "Empirical Programme and Falsifiability",
+   "content": [
+    {
+     "type": "list",
+     "items": [
+      "H1. Mismatch and dissonance. Operationalise Δ in perceptual tasks using two observers (or one under two filter conditions). Prediction: self-reported dissonance and physiological arousal increase monotonically with Δ.",
+      "H2. Cost scaling. Effortful reconciliation (reaction time, pupil dilation, BOLD activity in conflict-monitoring regions) should scale approximately quadratically with Δ. Falsifier: a linear or saturating relationship in a well-powered study.",
+      "H3. Cascade. In sequential-integration tasks, error in the final integrated estimate should grow with the number of forced reconciliations according to Proposition 3.",
+      "H4. Filter identification. Training that directs attention to the active filter should reduce measured reconciliation cost relative to a control that trains better stitching (belief revision).",
+      "H5. Contemplative states. Experienced practitioners reporting states close to the defined samādhi should show reduced indices of effortful self-referential processing (e.g. reduced default-mode-network activity)."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "12",
+   "heading": "Discussion and Limitations",
+   "content": [
+    {
+     "type": "subheader",
+     "text": "12.1 Interpretive scope"
+    },
+    {
+     "type": "list",
+     "items": [
+      "(i) Epistemic (weak): all human observation is partial and perspective-bound, and disagreements arise partly from non-matching perspectives.",
+      "(ii) Psychological (medium): reconciling incompatible perspectives is effortful, and the effort has costs that can be reduced by recognising one's filters.",
+      "(iii) Metaphysical (strong): an undivided field exists and is disclosed when the filter is fully relaxed."
+     ]
+    },
+    {
+     "type": "subheader",
+     "text": "12.2 Limitations"
+    },
+    {
+     "type": "list",
+     "items": [
+      "1. Self-reference. The theory is itself a fragment S produced by some filter and cannot claim to be f.",
+      "2. Modelling simplifications. The multiplicative window, identity transformation T and L^2 norm in Proposition 2 are simplifications.",
+      "3. Analogies are not derivations. Correspondences with quantum mechanics, sampling theory and Advaita are structural and heuristic.",
+      "4. The energy postulate. Postulate 1 is a modelling assumption; the quadratic form is chosen for tractability.",
+      "5. Samādhi as a limit. The state w ≡ 1 is a mathematical limit.",
+      "6. Textual scholarship. The attribution of Dṛg-Dṛśya-Viveka to Śaṅkara is traditional; scholarship is divided on its authorship and date."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "number": "13",
+   "heading": "Conclusion",
+   "content": [
+    {
+     "type": "paragraph",
+     "text": "We have presented Filter Theory, in which perception is modelled as the windowing S_i = f(x) · w(x - x_i) of an undivided field. Primary illusion is the mistaking of a fragment for the whole; secondary illusion is the mismatch Δ that results when fragments from different filters are forcibly joined. We proved that finitely many bounded observers cannot recover the whole from their fragments (Proposition 1), that mismatch vanishes for all fields iff the filters agree on their overlap (Proposition 2), that forced sequential reconciliation can compound error (Proposition 3), and that the limit w → 1 is mathematically consistent (Proposition 4)."
+    },
+    {
+     "type": "blockquote",
+     "text": "Reality does not need to be constructed; it needs to be allowed. Illusions are costly to maintain, since they must be paid for in energy, whereas truth, requiring no energy, is free; and observation, in this model, is the invoice."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "heading": "Appendix A. Master Summary of Mathematical Formulations",
+   "content": [
+    {
+     "type": "table",
+     "title": "Table 5: Master summary of the principal formulas",
+     "headers": [
+      "Quantity",
+      "Formula",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Realised reality",
+       "f(x)",
+       "Continuous, undivided, infinite field (Brahman / Dṛg)"
+      ],
+      [
+       "Observer filter",
+       "w(x - x_i)",
+       "Windowing function / upādhi centred at x_i"
+      ],
+      [
+       "Observed fragment",
+       "S_i = f(x) w(x - x_i)",
+       "Filtered observation / Dṛśyam"
+      ],
+      [
+       "Reconstruction attempt",
+       "f̂(x) = T_ij(S_i, S_j)",
+       "The mind's attempt to stitch fragments via T"
+      ],
+      [
+       "Boundary friction",
+       "Δ = ||∇S_i - T(∇S_j)||",
+       "Evidence of filter mismatch / cognitive dissonance"
+      ],
+      [
+       "Holding cost",
+       "E = κ Δ^2",
+       "Postulated energy cost (Postulate 1)"
+      ],
+      [
+       "Truth condition",
+       "Δ = 0 ⇔ w_i = w_j on Ω_ij",
+       "Zero energy, seamless fit (Prop. 2)"
+      ],
+      [
+       "Recoverability",
+       "Σ_i w_i = 1 a.e.",
+       "Partition of unity (Prop. 1)"
+      ],
+      [
+       "Equation of viveka",
+       "X ∈ 𝒪 ⇒ X ≠ Dṛg",
+       "Elimination of body, mind, filter, centre"
+      ],
+      [
+       "Equation of liberation",
+       "w → 1 ⇒ S_i → f, Δ → 0",
+       "Dissolution of centre x_i into undivided Dṛg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "heading": "Appendix B. English Rendering of the Malayalam Synthesis",
+   "content": [
+    {
+     "type": "paragraph",
+     "text": "B.1 Main thesis. Observation itself is the root cause of māyā. Three things are indispensable for observing an object: (1) a bounded viewpoint, the awareness \"I am here (x_i)\"; (2) separation, the duality \"the object seen is over there\"; and (3) a filter w(x), the limitation \"only what passes through this filter shall I see\" (eye, mind, language, belief). With S_i = f(x) w(x - x_i): f(x) is the continuous fundamental reality; w(x) is the observer's filter (upādhi); S_i is the fragment we see (dṛśyam). We never see f(x); we see only S_i."
+    },
+    {
+     "type": "paragraph",
+     "text": "B.2 Resolution (release from the filter). (1) Identify the filter: ask not \"What do I see?\" but \"Through what do I see?\" (2) Stop applying force (neti neti). (3) Separate: allow the fragments to separate by themselves; vertigo is the correct seeing. (4) When the filter dissolves (w → 1), the picture reveals itself. This is samādhi."
+    },
+    {
+     "type": "paragraph",
+     "text": "B.3 Conclusion. Reality need not be constructed; it must be allowed. Illusions must be paid for (energy must be spent); truth is free because it requires no energy. Observation is its invoice."
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "heading": "Appendix C. Glossary of Sanskrit Terms",
+   "content": [
+    {
+     "type": "table",
+     "title": "Table 6: Glossary of Sanskrit terms",
+     "headers": [
+      "Term",
+      "Meaning as used in this paper"
+     ],
+     "rows": [
+      [
+       "Advaita Vedānta",
+       "\"Non-dual\" school of Vedānta; ultimate reality is non-dual consciousness"
+      ],
+      [
+       "Akhandam",
+       "Undivided, without parts"
+      ],
+      [
+       "Anugraha",
+       "Grace; here, the unearned availability of w = 1"
+      ],
+      [
+       "Brahman",
+       "Ultimate non-dual reality"
+      ],
+      [
+       "Cit",
+       "Consciousness"
+      ],
+      [
+       "Dṛk / Dṛg",
+       "The seer (that which sees but is not seen)"
+      ],
+      [
+       "Dṛśyam",
+       "The seen (any observable object)"
+      ],
+      [
+       "Kāraṇa",
+       "Causal (level)"
+      ],
+      [
+       "Māyā",
+       "Appearance; apparent multiplicity superimposed on non-dual reality"
+      ],
+      [
+       "Neti neti",
+       "\"Not this, not this\"; method of negation"
+      ],
+      [
+       "Samādhi",
+       "Contemplative absorption; here, the limit w ≡ 1"
+      ],
+      [
+       "Sādhana",
+       "Spiritual practice or discipline"
+      ],
+      [
+       "Sthūla / Sūkṣma",
+       "Gross / subtle (levels)"
+      ],
+      [
+       "Svayam-prakāśa",
+       "Self-luminous"
+      ],
+      [
+       "Upādhi",
+       "Limiting adjunct; the filter w(x)"
+      ],
+      [
+       "Viveka",
+       "Discrimination, discernment"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "heading": "References",
+   "content": [
+    {
+     "type": "list",
+     "items": [
+      "Bergson, H. (1911). Matter and Memory (N. M. Paul & W. S. Palmer, Trans.). London: George Allen & Unwin.",
+      "Bryant, E. F. (2009). The Yoga Sutras of Patañjali. New York: North Point Press.",
+      "Cover, T. M., & Thomas, J. A. (2006). Elements of Information Theory (2nd ed.). Hoboken, NJ: Wiley.",
+      "Deutsch, E. (1969). Advaita Vedānta: A Philosophical Reconstruction. Honolulu: University Press of Hawaii.",
+      "Festinger, L. (1957). A Theory of Cognitive Dissonance. Stanford, CA: Stanford University Press.",
+      "Friston, K. (2010). The free-energy principle: a unified brain theory? Nature Reviews Neuroscience, 11(2), 127–138.",
+      "Gabor, D. (1946). Theory of communication. Journal of the Institution of Electrical Engineers, 93(III), 429–457.",
+      "Harris, F. J. (1978). On the use of windows for harmonic analysis with the discrete Fourier transform. Proceedings of the IEEE, 66(1), 51–83.",
+      "Hoffman, D. D. (2019). The Case Against Reality. New York: W. W. Norton.",
+      "Huxley, A. (1954). The Doors of Perception. London: Chatto & Windus.",
+      "James, W. (1898). Human Immortality. Boston: Houghton, Mifflin.",
+      "Kant, I. (1781/1787). Kritik der reinen Vernunft. Riga: Hartknoch.",
+      "Metzinger, T. (2003). Being No One. Cambridge, MA: MIT Press.",
+      "Nikhilananda, Swami (Trans.) (1931). Dṛg-Dṛśya-Viveka. Mysore: Sri Ramakrishna Ashrama.",
+      "Nyquist, H. (1928). Certain topics in telegraph transmission theory. Transactions of the AIEE, 47(2), 617–644.",
+      "Potter, K. H. (Ed.) (1981). Encyclopedia of Indian Philosophies, Vol. 3: Advaita Vedānta. Princeton University Press.",
+      "Shannon, C. E. (1949). Communication in the presence of noise. Proceedings of the IRE, 37(1), 10–21.",
+      "Shannon, C. E. (1959). Coding theorems for a discrete source with a fidelity criterion. IRE National Convention Record, 7(4), 142–163.",
+      "Slepian, D., & Pollak, H. O. (1961). Prolate spheroidal wave functions, Fourier analysis and uncertainty I. Bell System Technical Journal, 40(1), 43–63.",
+      "von Neumann, J. (1932). Mathematische Grundlagen der Quantenmechanik. Berlin: Springer.",
+      "Zurek, W. H. (2003). Decoherence, einselection, and the quantum origins of the classical. Reviews of Modern Physics, 75(3), 715–775."
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "year": "2026",
+  "license": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)"
+ }
+}
