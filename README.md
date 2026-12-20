@@ -4,7 +4,7 @@ Static A4 journal reader for independent research articles.
 
 ## Article files
 
-All article manuscripts and image assets are stored directly in `articles/`; article subfolders are not used. Manuscripts use `thesis_<article-id>.json` names, and images use `image_<article-id>_<figure-name>.png` names.
+All article manuscripts and image assets are stored directly in `articles/`; Manuscripts use `thesis_<article-id>.json` names, and images use `image_<article-id>_<figure-name>.png` names.
 
 The article list is generated from `articles/catalog.json`. Add JSON manuscripts there using paths relative to the repository root.
 
